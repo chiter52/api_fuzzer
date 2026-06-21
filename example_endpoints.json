@@ -1,0 +1,40 @@
+[
+  {
+    "method": "GET",
+    "url": "/users/{user_id}",
+    "description": "Get user by ID",
+    "auth": true,
+    "params": [
+      { "name": "user_id", "in": "path", "required": true, "example": 42 }
+    ]
+  },
+  {
+    "method": "GET",
+    "url": "/users",
+    "description": "List users",
+    "auth": true,
+    "params": [
+      { "name": "q",    "in": "query", "example": "alice" },
+      { "name": "page", "in": "query", "example": 1 }
+    ]
+  },
+  {
+    "method": "POST",
+    "url": "/login",
+    "description": "Authenticate",
+    "auth": false,
+    "params": [
+      { "name": "username", "in": "body", "required": true, "example": "admin" },
+      { "name": "password", "in": "body", "required": true, "example": "secret" }
+    ]
+  },
+  {
+    "method": "GET",
+    "url": "/files",
+    "description": "Get file by path",
+    "auth": false,
+    "params": [
+      { "name": "path", "in": "query", "required": true, "example": "report.pdf" }
+    ]
+  }
+]
